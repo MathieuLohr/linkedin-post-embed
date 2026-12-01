@@ -1,0 +1,26 @@
+.li-post-embed-controls-row {
+	display: flex;
+	gap: var(--spacing-xs, 0.5rem);
+	align-items: center;
+	margin-top: var(--spacing-xs, 0.5rem);
+	padding: var(--spacing-xs, 0.5rem);
+}
+
+.li-post-embed-input {
+	width: 100%;
+}
+
+.li-post-embed-inline-toggle {
+	border: none;
+	padding: 0;
+}
+
+.li-post-embed-submit {
+	margin-top: var(--spacing-m, 1rem);
+	width: 100%;
+}
+
+.li-post-embed-controls-row .mod-cta,
+.li-post-embed-controls-row .mod-cta + .mod-cta {
+	margin-left: var(--spacing-xs, 0.5rem);
+}

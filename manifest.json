@@ -1,0 +1,10 @@
+{
+	"id": "linkedin-post-embed",
+	"name": "LinkedIn Post Embed",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.4",
+	"description": "Saves public LinkedIn posts as notes (author, text, image, date, source) and embeds them when you paste a post URL.",
+	"author": "Mathieu Lohr",
+	"authorUrl": "https://github.com/MathieuLohr",
+	"isDesktopOnly": false
+}
